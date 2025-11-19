@@ -7,6 +7,8 @@ int main() {
     cout << "What's your name? ";
     cin >> name;
     cout << "Hello, " << name << "." << endl;
-   
+   string input;
+    count << "Enter your hex or decimal number":
+    cin >> input; 
     return 0;
 }
