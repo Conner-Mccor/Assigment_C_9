@@ -5,3 +5,5 @@ int main() {
     cout << "What's your name? ";
     cin >> name;
     cout << "Hello, " << name << "." << endl;
+    return 0;
+}
