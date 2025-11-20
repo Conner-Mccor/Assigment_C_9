@@ -12,4 +12,9 @@ int main() {
     cout << "Enter your hex or decimal number";
     cin >> input; 
     return 0;
+    
+    int hex = 0;
+    int dec = 0;
+   
+   return 0;
 }
