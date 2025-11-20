@@ -23,3 +23,13 @@ int parsephase() {
         cout << "This is a hexdecimal"
         int hex = 1;
 
+    }
+    else {
+        cout << "This is a decimal"
+        int dec = 1:
+
+        return 0:
+    }
+
+
+   }
