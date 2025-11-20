@@ -19,3 +19,7 @@ int main() {
    return 0;
 }
 int parsephase() {
+    if (input.rfind("0x", 0)) {
+        cout << "This is a hexdecimal"
+        int hex = 1;
+
