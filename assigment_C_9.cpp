@@ -3,8 +3,8 @@
 #include <algorithm>
 using namespace std;
 string parsephase (const string& numb){
-    if (numb.starts_with("0x")) {
-        return "This is a hexdecimal";
+    if (numb.rfind("0x", 0) == 0) {
+        return "hexdecimal";
         
 
     }
