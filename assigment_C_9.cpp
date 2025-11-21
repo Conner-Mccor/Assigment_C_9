@@ -1,5 +1,6 @@
 #include <iostream>
 #include <string>
+#include <algorithm>
 using namespace std;
 string parsephase (const string& numb){
     if (numb.starts_with("0x")) {
