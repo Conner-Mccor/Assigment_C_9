@@ -13,6 +13,16 @@ string parsephase (const string& numb){
       
 
     }
+}
+int convert_to_binary (const string& numb, const string& type) {
+    if (type = "hexdecimal"){
+        return stoul(input, nullptr, 16);
+    else 
+        return stoul(input, nullptr, 16)
+    }
+
+
+}
 
 int main() {
     int hex = 0;
