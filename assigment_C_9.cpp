@@ -1,7 +1,7 @@
 #include <iostream>
 #include <string>
 using namespace std;
-string parsephase (string numb){
+string parsephase (const string& numb){
     if (numb.starts_with("0x")) {
         return "This is a hexdecimal";
         
@@ -21,10 +21,10 @@ int main() {
     cin >> name;
     cout << "Hello, " << name << "." << endl;
    
-   string numb;
+   string user_input;
     cout << "Enter your hex or decimal number";
-    cin >> numb; 
-    int parsephase(numb)
+    cin >> user_input; 
+    int parsephase(user_input)
     
   
    
