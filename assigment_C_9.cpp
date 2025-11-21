@@ -1,6 +1,7 @@
 #include <iostream>
 #include <string>
 #include <algorithm>
+#include <cstdlib>
 using namespace std;
 string parsephase (const string& numb){
     if (numb.rfind("0x", 0) == 0) {
