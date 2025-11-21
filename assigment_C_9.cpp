@@ -35,7 +35,11 @@ int main() {
    string user_input;
     cout << "Enter your hex or decimal number";
     cin >> user_input; 
-    int parsephase(user_input)
+    cout <<"This is a " << parsephase(user_input) << endl;
+    string type = parsephase(user_input);
+
+    int result convert_to_binary(user_input);
+    cout << "Here is the binary" << result << endl;
     
   
    
