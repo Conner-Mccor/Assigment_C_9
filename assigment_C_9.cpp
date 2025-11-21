@@ -9,7 +9,7 @@ string parsephase (const string& numb){
 
     }
     else {
-        return "This is a decimal";
+        return "decimal";
       
 
     }
