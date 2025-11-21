@@ -16,10 +16,11 @@ string parsephase (const string& numb){
     }
 }
 int convert_to_binary (const string& numb, const string& type) {
-    if (type = "hexdecimal"){
-        return stoul(input, nullptr, 16);
-    else 
-        return stoul(input, nullptr, 16)
+    if (type == "hexdecimal"){
+        return std::stoul(numb, nullptr, 16);
+    }
+    else {
+        return std::stoul(numb, nullptr, 10);
     }
 
 
