@@ -18,19 +18,12 @@ string parsephase (const string& numb){
 int convert_to_binary (const string& numb, const string& type) {
     if (type == "hexdecimal"){
          std::stoul(numb, nullptr, 16);
-         do {
-        binary = char('0' + (value % 2)) + binary;
-        value /= 2;
-    } while (value > 0);
+      
 
-    return binary;
+    
     else {
-        do {
-        binary = char('0' + (value % 2)) + binary;
-        value /= 2;
-    } while (value > 0);
-
-    return binary;
+      
+   
     }
 
 
