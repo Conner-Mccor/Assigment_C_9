@@ -1,17 +1,16 @@
 #include <iostream>
 #include <string>
 using namespace std;
-int parsephase rfind("Ox",0)(input){
-    if (input.rfind("0x", 0)) {
-        cout << "This is a hexdecimal"
-        int hex = 1;
+string parsephase (string numb){
+    if (numb.starts_with("0x")) {
+        return "This is a hexdecimal";
+        
 
     }
     else {
-        cout << "This is a decimal"
-        int dec = 1:
+        return "This is a decimal";
+      
 
-        return 0:
     }
 
 int main() {
@@ -22,10 +21,10 @@ int main() {
     cin >> name;
     cout << "Hello, " << name << "." << endl;
    
-   string input;
+   string numb;
     cout << "Enter your hex or decimal number";
-    cin >> input; 
-    int parsephase(input)
+    cin >> numb; 
+    int parsephase(numb)
     
   
    
