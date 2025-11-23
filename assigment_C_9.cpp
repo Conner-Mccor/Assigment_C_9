@@ -4,6 +4,7 @@
 #include <cstdlib>
 using namespace std;
 string parsephase (const string& numb){
+
     if (numb.rfind("0x", 0) == 0) {
         return "hexdecimal";
         
@@ -16,15 +17,18 @@ string parsephase (const string& numb){
     }
 }
 string convert_to_binary (const string& numb, const string& type) {
+   
+    unsigned int value;
+   
     if (type == "hexdecimal"){
-         std::stoul(numb, nullptr, 16);
+         value = std::stoul(numb.substr(2), nullptr, 16);
       
 
     }
     else {
-        std::stoul(numb, nullptr, 16);
+        value = std::stoul(numb, nullptr, 10);
     }
-    unsigned int value;
+    
     string binary = "";
     do {
         binary = char('0' + (value % 2)) + binary;
