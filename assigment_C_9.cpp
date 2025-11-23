@@ -20,7 +20,7 @@ string convert_to_binary (const string& numb, const string& type) {
          std::stoul(numb, nullptr, 16);
       
 
-    
+    }
     else {
       
    
