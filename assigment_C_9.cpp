@@ -31,8 +31,13 @@ string convert_to_binary (const string& numb, const string& type) {
         value /= 2;
     }while (value > 0);
 
-
+    
+    return binary;
 }
+
+
+
+
 
 int main() {
     int hex = 0;
