@@ -58,7 +58,7 @@ int main() {
     string type = parsephase(user_input);
 
     string result = convert_to_binary(user_input, type);
-    cout << "Here is the binary" << result << endl;
+    cout << "Here is the binary " << result << endl;
     
   
    
