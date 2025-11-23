@@ -15,7 +15,7 @@ string parsephase (const string& numb){
 
     }
 }
-int convert_to_binary (const string& numb, const string& type) {
+string convert_to_binary (const string& numb, const string& type) {
     if (type == "hexdecimal"){
          std::stoul(numb, nullptr, 16);
       
@@ -43,7 +43,7 @@ int main() {
     cout <<"This is a " << parsephase(user_input) << endl;
     string type = parsephase(user_input);
 
-    int result = convert_to_binary(user_input, type);
+    string result = convert_to_binary(user_input, type);
     cout << "Here is the binary" << result << endl;
     
   
